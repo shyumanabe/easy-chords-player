@@ -4,6 +4,9 @@ This software allows users to play chords very easily and flexibly.
 
 自由にコードを配置して再生できる、Pythonベースのデスクトップアプリです。ピアノの自然な減衰音でコードを鳴らし、ルート音（分数コードの場合は指定したベース音）はウッドベース（アコースティックベース）の音色で鳴らします。
 
+<img width="1215" height="740" alt="スクリーンショット 2026-08-18 12 32 21" src="https://github.com/user-attachments/assets/c2ce97ff-19fd-45ef-bd48-f70fe4d35c35" />
+
+
 ## セットアップ
 
 依存管理には [uv](https://docs.astral.sh/uv/) を使用します。
