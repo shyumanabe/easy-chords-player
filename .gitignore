@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# SoundFont binary (~150MB); download locally via scripts/download_soundfont.py
+assets/soundfonts/*.sf2
+
+CLAUDE.md
